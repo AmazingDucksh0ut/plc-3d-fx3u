@@ -1,0 +1,11 @@
+Model Information:
+* title:	Suit Case
+* source:	https://sketchfab.com/3d-models/suit-case-970a4e363d684832ae73d008ee60c124
+* author:	Invictus fulgur (https://sketchfab.com/Invictus_fulgur)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Suit Case" (https://sketchfab.com/3d-models/suit-case-970a4e363d684832ae73d008ee60c124) by Invictus fulgur (https://sketchfab.com/Invictus_fulgur) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

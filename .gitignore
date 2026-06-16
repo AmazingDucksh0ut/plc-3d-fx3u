@@ -1,0 +1,56 @@
+# ============================================================
+# Unity .gitignore — 放到每個 Unity 專案的根目錄，改名為 .gitignore
+# ============================================================
+
+# Unity 自動產生（不上傳）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# 但 Assets 內的 .meta 要保留（Unity 靠它對應資產）
+!/[Aa]ssets/**/*.meta
+
+# IDE / 編譯產生
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 匯出 / 建置產物
+ExportedObj/
+*.exe
+*.app
+*.apk
+*.aab
+*.unitypackage
+
+# 編寫介面執行時的輸出資料夾（如需保留範例可自行移除此行）
+exports/
+
+# ============================================================
+# 第三方：EasyModbusTCP（GPLv3）— 不隨附，使用者自行取得（論文 3.1.5）
+# 僅 3D 顯示前端 4 個專案有此檔；放這裡可確保不會被誤傳
+# ============================================================
+[Aa]ssets/[Pp]lugins/EasyModbus.dll
+[Aa]ssets/[Pp]lugins/EasyModbus.dll.meta
+
+# OS
+.DS_Store
+Thumbs.db
